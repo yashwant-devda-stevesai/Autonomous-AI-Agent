@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-generativeai
+python-docx
+pydantic
+python-dotenv
